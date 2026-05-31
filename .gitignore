@@ -1,0 +1,22 @@
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+build/
+out/
+cmake-build-*/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.app/
+# user-supplied Kickstart ROMs (P-AMH-05)
+*.rom
+*.ROM
+external/*/build/
